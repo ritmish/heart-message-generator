@@ -14,6 +14,11 @@ A simple Python project that generates messages in a heart-shaped pattern.
 
    python heart_message.py
 
+## 📸 Project Preview
+
+![Heart Message Generator]
+(heart-preview.png)
+
 ## 🎯 Project Purpose
 
 Created to practise Python programming and explore creative text-based output.
